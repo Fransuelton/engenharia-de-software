@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Node / Expo
+node_modules/
+.expo/
+
+# Java / Maven
+target/
